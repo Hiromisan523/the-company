@@ -3,6 +3,7 @@ require_once "Database.php";
 
 class User extends Database{
 
+    // store() used to insert records in users table
     public function store($request)
     {
         $first_name = $request['first_name'];
